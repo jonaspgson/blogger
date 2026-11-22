@@ -26,6 +26,15 @@ s { text-decoration: line-through; }
   line-height: 1;
 }
 
+.blog-posts .entry-title .subheadline {
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.featured-item.item-0 .entry-title .subheadline {
+  font-size: 1.2rem;
+}
+
 .span-1, span-1 { display: block; height: 1rem; }
 .span-2, span-2 { display: block; height: 2rem; }
 .span-3, span-3 { display: block; height: 3rem; }
