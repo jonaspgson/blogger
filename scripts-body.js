@@ -414,7 +414,7 @@ function initDarkModeToggle() {
   // Konfiguration (samma värden som i tillägget, justera vid behov)
   const themeConfig = {
     brightness: 100,
-    contrast: 90,
+    contrast: 100,
     sepia: 0
   };
 
@@ -456,49 +456,3 @@ function initDarkModeToggle() {
     });
   }
 }
-
-/*
-function initDarkModeToggle() {
-  const themeConfig = {
-    brightness: 100,
-    contrast: 90,
-    sepia: 10
-  };
-
-  function enableDark() {
-    if (window.DarkReader) {
-      DarkReader.setFetchMethod(window.fetch);
-      DarkReader.enable(themeConfig);
-      localStorage.setItem("theme", "dark");
-    }
-  }
-
-  function disableDark() {
-    if (window.DarkReader) {
-      DarkReader.disable();
-      localStorage.setItem("theme", "light");
-    }
-  }
-
-  // 1. Kontrollera sparat val vid sidladdning
-  const savedTheme = localStorage.getItem("theme");
-  
-  if (savedTheme === "dark") {
-    enableDark();
-  } else if (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-    enableDark();
-  }
-
-  // 2. Lyssna på klick på dokumentet (fungerar även om knappen laddas sent av Blogger)
-  document.addEventListener("click", function(e) {
-    if (e.target.closest("#dark-mode-toggle")) {
-      e.preventDefault();
-      if (window.DarkReader && DarkReader.isEnabled()) {
-        disableDark();
-      } else {
-        enableDark();
-      }
-    }
-  });
-}
-*/
