@@ -415,7 +415,7 @@ function initDarkModeToggle() {
   const themeConfig = {
     brightness: 100,
     contrast: 90,
-    sepia: 10
+    sepia: 0
   };
 
   // Aktivera Dark Reader
