@@ -78,6 +78,11 @@ s { text-decoration: line-through; }
   margin: 2rem 0;
 }
 
+/* Undviker extra luft när en reklamplats inte används */
+.header-ad-wrap:has(#header-ad-slot:empty) {
+  display: none;
+}
+
 
 /* Image container for vertical images – can be used in the enclosing <a> tag. */
 image-container {
