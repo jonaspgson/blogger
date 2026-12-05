@@ -570,11 +570,6 @@ button.theme-switch {
   align-items: center;
   vertical-align: middle;
 }
-      
-#slide-menu button.theme-switch {
-  display: block;
-  padding: 0;
-}
 
 .theme-switch .switch-track {
   width: 52px;
@@ -608,6 +603,23 @@ button.theme-switch {
 
 .theme-switch .icon-moon {
   display: none !important;
+}
+
+/* Mobilmenyn */
+#slide-menu button.theme-switch {
+  display: block;
+  padding: 1.5rem 0;
+  margin: 1.5rem auto 0;
+  height: auto;
+  border-top: 1px solid #ccc;
+  width: 100%;
+}
+
+#slide-menu button.theme-switch::before {
+  content: 'Toggle dark mode';
+  display: inline-block;
+  margin-right: .5rem;
+  color: #666;
 }
 
 /* --- När mörkt läge är aktivt --- */
