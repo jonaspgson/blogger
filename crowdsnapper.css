@@ -187,6 +187,7 @@ body {
   right: 0;
   top: 0;
   border-bottom-left-radius: 25px 60px;
+  border-bottom-right-radius: 0;
   box-shadow: -10px 5px 15px #000;
 }
 .post-body img:first-of-type {
