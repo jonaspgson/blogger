@@ -443,6 +443,7 @@ function initDarkModeToggle() {
   // Egna CSS-regler och undantag för Dark Reader
   const themeFixes = {
     // 1. Element som Dark Reader INTE ska röra/invertera alls
+	url: ['*'],
     invert: [],
     ignoreInlineStyle: [],
     ignoreImageAnalysis: [],
