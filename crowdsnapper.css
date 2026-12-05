@@ -125,9 +125,11 @@ body {
 	display: inline-block;
 }
 .widget .title-wrap > a.more { 
+	font-weight: 500;
+	margin-top: 5px;
 	padding: 5px; 
 	float: none;
-	background-color: #F64E4E;
+	background-color: #222; /*#F64E4E;*/
 	color: #fff;
 	display: block;
 }
@@ -135,6 +137,11 @@ body {
 	background-color: #f30;
 	color: #fff !important;
 }
+html.dark-mode-active .widget .title-wrap > a.more {
+  background-color: #eee;
+  color: #000;
+}
+
 .home .header-ad .widget {
 	margin:0;
 }
