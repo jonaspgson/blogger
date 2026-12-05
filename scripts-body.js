@@ -460,7 +460,7 @@ function initDarkModeToggle() {
   function enableDark() {
     if (window.DarkReader) {
       DarkReader.setFetchMethod(window.fetch);
-      DarkReader.enable(themeConfig);
+      DarkReader.enable(themeConfig, themeFixes);
       document.documentElement.classList.add("dark-mode-active");
       localStorage.setItem("theme", "dark");
     }
