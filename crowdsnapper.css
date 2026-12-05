@@ -137,10 +137,6 @@ body {
 	background-color: #f30;
 	color: #fff !important;
 }
-html.dark-mode-active .widget .title-wrap > a.more {
-  background-color: #eee !important;
-  color: #000 !important;
-}
 
 .home .header-ad .widget {
 	margin:0;
