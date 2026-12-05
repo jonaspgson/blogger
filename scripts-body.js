@@ -440,6 +440,22 @@ function initDarkModeToggle() {
     grayscale: 0
   };
 
+  // Egna CSS-regler och undantag för Dark Reader
+  const themeFixes = {
+    // 1. Element som Dark Reader INTE ska röra/invertera alls
+    invert: [],
+    ignoreInlineStyle: [],
+    ignoreImageAnalysis: [],
+    
+    // 2. Egen CSS som appliceras EFTER att Dark Reader är klart (inverteras inte!)
+    css: `
+      .widget .title-wrap > a.more {
+        background-color: #eeeeee !important;
+        color: #000000 !important;
+      }
+    `
+  };
+	
   function enableDark() {
     if (window.DarkReader) {
       DarkReader.setFetchMethod(window.fetch);
