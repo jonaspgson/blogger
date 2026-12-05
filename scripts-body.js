@@ -409,6 +409,76 @@ function initGalleryToggle() {
 /* -------------- Dark Mode Toggle ---------------- */
 
 function initDarkModeToggle() {
+  // 1. Hitta alla menylänkar med href="#dark-mode-toggle" (både desktop & mobil)
+  const menuLinks = document.querySelectorAll('a[href="#dark-mode-toggle"]');
+  
+  menuLinks.forEach(function(link) {
+    // Skapa det grafiska reglaget
+    const switchBtn = document.createElement("button");
+    switchBtn.className = "theme-switch dark-mode-toggle";
+    switchBtn.type = "button";
+    switchBtn.setAttribute("aria-label", "Växla mörkt läge");
+    switchBtn.setAttribute("title", "Växla mörkt läge");
+    switchBtn.innerHTML = `
+      <span class="switch-track">
+        <span class="switch-thumb">
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+        </span>
+      </span>
+    `;
+    
+    // Ersätt den vanliga <a>-länken med knappen
+    link.replaceWith(switchBtn);
+  });
+
+  // 2. Dark Reader-konfiguration
+  const themeConfig = {
+    brightness: 100,
+    contrast: 100,
+    sepia: 0
+  };
+
+  function enableDark() {
+    if (window.DarkReader) {
+      DarkReader.setFetchMethod(window.fetch);
+      DarkReader.enable(themeConfig);
+      localStorage.setItem("theme", "dark");
+    }
+  }
+
+  function disableDark() {
+    if (window.DarkReader) {
+      DarkReader.disable();
+      localStorage.setItem("theme", "light");
+    }
+  }
+
+  // 3. Kontrollera sparat val vid sidladdning
+  const savedTheme = localStorage.getItem("theme");
+  
+  if (savedTheme === "dark") {
+    enableDark();
+  } else if (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    enableDark();
+  }
+
+  // 4. Lyssna på klick på alla reglage (både desktop & mobil)
+  document.addEventListener("click", function(e) {
+    if (e.target.closest(".dark-mode-toggle")) {
+      e.preventDefault();
+      if (window.DarkReader && DarkReader.isEnabled()) {
+        disableDark();
+      } else {
+        enableDark();
+      }
+    }
+  });
+}
+
+
+/*
+function initDarkModeToggle() {
   const toggleBtn = document.getElementById("dark-mode-toggle");
   
   // Konfiguration (samma värden som i tillägget, justera vid behov)
@@ -456,3 +526,4 @@ function initDarkModeToggle() {
     });
   }
 }
+*/
