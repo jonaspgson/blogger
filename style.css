@@ -609,23 +609,23 @@ button.theme-switch {
   display: none !important;
 }
 
-/* --- När Dark Reader är aktivt --- */
-html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .switch-track {
-  background-color: #334155;
-  border-color: #475569;
+/* --- När mörkt läge är aktivt --- */
+html.dark-mode-active .theme-switch .switch-track {
+  background-color: #334155 !important;
+  border-color: #475569 !important;
 }
 
-html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .switch-thumb {
-  transform: translateX(24px);
-  background-color: #0f172a;
-  color: #f8fafc;
+html.dark-mode-active .theme-switch .switch-thumb {
+  transform: translateX(24px) !important;
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
 }
 
-html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .icon-sun {
+html.dark-mode-active .theme-switch .icon-sun {
   display: none !important;
 }
 
-html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .icon-moon {
+html.dark-mode-active .theme-switch .icon-moon {
   display: inline-block !important;
 }
 
