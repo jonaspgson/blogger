@@ -27,7 +27,8 @@
 .main-menu-wrap, 
 .search-toggle,
 .show-gmag-pro-mobile-menu,
-#gmag-pro-main-menu-nav > li > a {
+#gmag-pro-main-menu-nav > li > a,
+#gmag-pro-main-menu-nav button.theme-switch {
 	height: var(--menu-height);
 }
 .search-toggle,
