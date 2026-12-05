@@ -434,12 +434,10 @@ function initDarkModeToggle() {
 
   // 2. Dark Reader-konfiguration
   const themeConfig = {
-    brightness: 100,
-    contrast: 100,
+    brightness: 150,
+    contrast: 130,
     sepia: 0,
-    grayscale: 0,
-    darkSchemeBackgroundColor: '#181a1b', // Neutral mörkgrå bakgrund (istället för varmbrun)
-    darkSchemeTextColor: '#e8e6e3'        // Ren ljusgrå/vit text (ändra till '#ffffff' för kritvitt)
+    grayscale: 0
   };
 
   function enableDark() {
