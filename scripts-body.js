@@ -443,6 +443,7 @@ function initDarkModeToggle() {
     if (window.DarkReader) {
       DarkReader.setFetchMethod(window.fetch);
       DarkReader.enable(themeConfig);
+      document.documentElement.classList.add("dark-mode-active");
       localStorage.setItem("theme", "dark");
     }
   }
@@ -450,6 +451,7 @@ function initDarkModeToggle() {
   function disableDark() {
     if (window.DarkReader) {
       DarkReader.disable();
+      document.documentElement.classList.remove("dark-mode-active");
       localStorage.setItem("theme", "light");
     }
   }
