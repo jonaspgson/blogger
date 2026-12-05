@@ -417,8 +417,8 @@ function initDarkModeToggle() {
     const switchBtn = document.createElement("button");
     switchBtn.className = "theme-switch dark-mode-toggle";
     switchBtn.type = "button";
-    switchBtn.setAttribute("aria-label", "Växla mörkt läge");
-    switchBtn.setAttribute("title", "Växla mörkt läge");
+    switchBtn.setAttribute("aria-label", "Toggle dark mode");
+    switchBtn.setAttribute("title", "Toggle dark mode");
     switchBtn.innerHTML = `
       <span class="switch-track">
         <span class="switch-thumb">
@@ -479,53 +479,3 @@ function initDarkModeToggle() {
 }
 
 
-/*
-function initDarkModeToggle() {
-  const toggleBtn = document.getElementById("dark-mode-toggle");
-  
-  // Konfiguration (samma värden som i tillägget, justera vid behov)
-  const themeConfig = {
-    brightness: 100,
-    contrast: 100,
-    sepia: 0
-  };
-
-  // Aktivera Dark Reader
-  function enableDark() {
-    if (window.DarkReader) {
-      DarkReader.setFetchMethod(window.fetch); // Viktigt för externa CSS-filer i Blogger
-      DarkReader.enable(themeConfig);
-      localStorage.setItem("theme", "dark");
-    }
-  }
-
-  // Avaktivera Dark Reader
-  function disableDark() {
-    if (window.DarkReader) {
-      DarkReader.disable();
-      localStorage.setItem("theme", "light");
-    }
-  }
-
-  // 1. Kontrollera sparat val vid sidladdning
-  const savedTheme = localStorage.getItem("theme");
-  
-  if (savedTheme === "dark") {
-    enableDark();
-  } else if (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-    // Valfritt: Slå på automatiskt om besökarens enhet kör mörkt läge och inget val gjorts än
-    enableDark();
-  }
-
-  // 2. Lyssna på klick på knappen
-  if (toggleBtn) {
-    toggleBtn.addEventListener("click", function() {
-      if (DarkReader.isEnabled()) {
-        disableDark();
-      } else {
-        enableDark();
-      }
-    });
-  }
-}
-*/
