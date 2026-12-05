@@ -523,7 +523,6 @@ image-carousel image-caption.visible {
     opacity: 1;
 }
 
-
 /* Prickar */
 .image-wrapper .carousel-dots {
     position: absolute;
@@ -553,6 +552,81 @@ image-carousel image-caption.visible {
     .image-wrapper .button-right::after {
         font-size: 60px;
     }
+}
+
+
+/* ----------- DARK MODE TOGGLE SWITCH ---------- */
+/* Requires external JS + custom toggler script.  */
+
+button.theme-switch {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  height: 50px;
+  padding: 0 12px;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+      
+#slide-menu button.theme-switch {
+  display: block;
+  padding: 0;
+}
+
+.theme-switch .switch-track {
+  width: 52px;
+  height: 28px;
+  background-color: #cbd5e1;
+  border-radius: 999px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease;
+  border: 1px solid #94a3b8;
+}
+
+.theme-switch .switch-thumb {
+  width: 20px;
+  height: 20px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  line-height: 1;
+  color: #f59e0b;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease;
+}
+
+.theme-switch .icon-moon {
+  display: none !important;
+}
+
+/* --- När Dark Reader är aktivt --- */
+html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .switch-track {
+  background-color: #334155;
+  border-color: #475569;
+}
+
+html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .switch-thumb {
+  transform: translateX(24px);
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .icon-sun {
+  display: none !important;
+}
+
+html[data-darkreader-scheme=&quot;dark&quot;] .theme-switch .icon-moon {
+  display: inline-block !important;
 }
 
 
