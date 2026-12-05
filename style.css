@@ -579,7 +579,7 @@ button.theme-switch {
 .theme-switch .switch-track {
   width: 52px;
   height: 28px;
-  background-color: #cbd5e1;
+  background-color: #eee; /*#cbd5e1;*/
   border-radius: 999px;
   position: relative;
   display: inline-flex;
@@ -587,7 +587,7 @@ button.theme-switch {
   padding: 3px;
   box-sizing: border-box;
   transition: background-color 0.3s ease;
-  border: 1px solid #94a3b8;
+  border: 0px solid #94a3b8;
 }
 
 .theme-switch .switch-thumb {
