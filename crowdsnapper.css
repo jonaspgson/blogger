@@ -196,15 +196,15 @@ body {
 
 /* Mobile */
 .gmag-pro-mobile-menu ul li {
-	padding: .5rem 0;
+	/*padding: .5rem 0;*/
 	line-height: 1;
 }
 .gmag-pro-mobile-menu ul li,
 .gmag-pro-mobile-menu ul li.has-sub .submenu-toggle::after {
-	font-size: 2.5rem;
+	font-size: 1.5rem;
 }
 .gmag-pro-mobile-menu > ul > li > ul > li a {
-	font-size: 1.5rem;
+	font-size: 1.2rem;
 }
 @media (max-width: 980px) {
 	.back-top { bottom: 40px !important; }
