@@ -71,10 +71,7 @@ body {
 	/* background: linear-gradient(#eee,#fff); */
 }
 
-.featured-posts *,
-.videos-block * {
-  border-radius: 0;
-}
+
 
 .featured-posts,
 .videos-block {
@@ -999,17 +996,25 @@ sticky-navigation .active-tab a {
   border-bottom-right-radius: 0;
 }
 
+.post-body img:first-of-type {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
 .sidebar > .HTML .widget-title {
   padding-bottom: 38px;
 }
 
-#breadcrumb, 
 byline-title, 
-.CSS_LIGHTBOX *,
-.mobile-logo img,
-.post-body .gear-info h3, 
 footer, 
-footer *
+footer *,
+#breadcrumb, 
+.CSS_LIGHTBOX *,
+.featured-posts *,
+.mobile-logo img,
+.navbar-wrap,
+.post-body .gear-info h3, 
+.videos-block *
 {
   border-radius: 0;
 }
