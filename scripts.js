@@ -1,3 +1,24 @@
+/* Sätter bakgrunden till mörk direkt under inläsning vid mörkt läge (innan Dark Reader hunnit sätta igång) */
+(function() {
+  const savedTheme = localStorage.getItem("theme");
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  
+  if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
+    document.documentElement.style.backgroundColor = "#121212";
+    document.documentElement.classList.add("dark-mode-active");
+    
+    if (window.DarkReader) {
+      DarkReader.setFetchMethod(window.fetch);
+      DarkReader.enable({
+        brightness: 150,
+        contrast: 150,
+        sepia: 0
+      });
+    }
+  }
+})();
+
+
 
 /* Requires Font-Awesome and additional CSS. */
 function rateThis(n) {
