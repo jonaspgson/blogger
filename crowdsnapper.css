@@ -132,6 +132,7 @@ body {
 	background-color: #222; /*#F64E4E;*/
 	color: #fff;
 	display: block;
+	transition: .2s;
 }
 .widget .title-wrap > a.more:hover {
 	background-color: #f30;
