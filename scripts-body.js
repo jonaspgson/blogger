@@ -452,8 +452,11 @@ function initDarkModeToggle() {
     css: `
       html.cs .widget .title-wrap > a.more,
       html.cs .widget .title-wrap > a.more:hover {
-        background-color: #eeeeee !important;
-        color: #000000 !important;
+        background-color: #eeeeee;
+        color: #000000;
+      }
+	  html.cs #breadcrumb {
+        border-bottom: 1px solid #ccc;
       }
     `
   };
