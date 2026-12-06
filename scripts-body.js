@@ -471,6 +471,7 @@ function initDarkModeToggle() {
     if (window.DarkReader) {
       DarkReader.disable();
       document.documentElement.classList.remove("dark-mode-active");
+	  document.documentElement.style.backgroundColor = ""; // Rensar den tillfälliga mörka bakgrunden som sätts i <head> under inläsning i mörkt läge
       localStorage.setItem("theme", "light");
     }
   }
