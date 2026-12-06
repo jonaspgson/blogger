@@ -462,6 +462,7 @@ function initDarkModeToggle() {
 	  html.cs #breadcrumb a { color: #a9b4ba; }
 	  html.cs #breadcrumb .delimiter:after, #breadcrumb delimiter:after { color: #999; }
 	  html.cs #breadcrumb a.home, html.cs #breadcrumb a:hover { color: #ff3300; }
+	  html.cs event-info { color: #ddd; }
     `
   };
 	
