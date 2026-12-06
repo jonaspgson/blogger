@@ -458,15 +458,10 @@ function initDarkModeToggle() {
 		background-color: #f30;
 		color: #ffffff;
 	  }
-	  html.cs #breadcrumb {
-        border-bottom: 1px solid #333;
-      }
-	  html.cs #breadcrumb a {
-		color: #a9b4ba;
-	  }
-	  html.cs #breadcrumb .delimiter:after, #breadcrumb delimiter:after {
-		color: #999;
-	  }
+	  html.cs #breadcrumb { border-bottom: 1px solid #333; }
+	  html.cs #breadcrumb a { color: #a9b4ba; }
+	  html.cs #breadcrumb .delimiter:after, #breadcrumb delimiter:after { color: #999; }
+	  #breadcrumb a.home { color: #ff3300; }
     `
   };
 	
