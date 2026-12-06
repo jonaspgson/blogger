@@ -450,7 +450,8 @@ function initDarkModeToggle() {
     
     // 2. Egen CSS som appliceras EFTER att Dark Reader är klart (inverteras inte!)
     css: `
-      .widget .title-wrap > a.more {
+      html.cs .widget .title-wrap > a.more,
+      html.cs .widget .title-wrap > a.more:hover {
         background-color: #eeeeee !important;
         color: #000000 !important;
       }
