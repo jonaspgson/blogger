@@ -1001,10 +1001,24 @@ sticky-navigation .active-tab a {
   border-bottom-right-radius: 0;
 }
 
-.post-body img:first-of-type {
+/* Styla första bilden */
+.post-body > img,
+.post-body > a:has(img) img {
   border-top-left-radius: 0;
   border-top-right-radius: 0;
 }
+
+/* Återställ alla bilder som kommer efter den första (oavsett om de har <a> eller inte) */
+.post-body > :is(img, a:has(img)) ~ :is(img, a:has(img)),
+.post-body > :is(img, a:has(img)) ~ a:has(img) img {
+  border-radius: var(--border-radius) !important;
+}
+
+/*
+.post-body img:first-of-type {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+} */
 
 .sidebar > .HTML .widget-title {
   padding-bottom: 38px;
