@@ -1011,7 +1011,8 @@ sticky-navigation .active-tab a {
 /* Återställ alla bilder som kommer efter den första (oavsett om de har <a> eller inte) */
 .post-body > :is(img, a:has(img)) ~ :is(img, a:has(img)),
 .post-body > :is(img, a:has(img)) ~ a:has(img) img {
-  border-radius: var(--border-radius) !important;
+  border-top-left-radius: var(--border-radius);
+  border-top-right-radius: var(--border-radius);
 }
 
 /*
