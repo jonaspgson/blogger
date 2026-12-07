@@ -462,6 +462,8 @@ function initDarkModeToggle() {
 	  html.cs #breadcrumb a { color: #a9b4ba; }
 	  html.cs #breadcrumb .delimiter:after, #breadcrumb delimiter:after { color: #999; }
 	  html.cs #breadcrumb a.home, html.cs #breadcrumb a:hover { color: #ff3300; }
+	  html.cs .item-post .blog-entry-header { background: linear-gradient(0deg, rgb(0, 0, 0) 0%, rgb(34, 34, 34) 100%); }
+	  html.cs .item-post .blog-entry-header .entry-meta { background-color: #222; }
 	  html.cs event-info { color: #ddd; }
     `
   };
