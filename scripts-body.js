@@ -28,12 +28,8 @@ function initBylines() {
     x: {
       name: "Guest Writer",
       defaultTitle: "Words",
-      /*image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiX4HO05NoCEM3S3POkmS7QjAnaNS-LFAdtmH5iLW6CaECnQOws_cAXdGoVQXnxwg5Ln9Ph6wc0Rk7K7P5kOIf7Vu1GnGNkZT7tD8hgTVU8iwk7lFdYiy_a_-vzf2DC_tited7LAQokeRbX5WGvCjs4LhVdzE2cn4Jw5hf_rx-Yr7MGmhrCSOFMSejFA/s400-rw/hardcore-superstar-oasen-festival-2025-crowdsnapper-5.webp",*/
-      links: {
-        instagram: "https://www.instagram.com/agda_art",
-        /*x: "https://x.com/agdasvensson",*/
-        youtube: "https://www.youtube.com/@agdasvensson"
-      }
+      image: "",
+      links: {}
     }
     // Lägg till fler personer här
   };
